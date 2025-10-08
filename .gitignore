@@ -1,0 +1,18 @@
+# Build and IDE folders
+/target/
+/bin/
+/out/
+*.class
+
+# IDE config
+/.idea/
+/.vscode/
+/*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and env files
+*.log
+.env
