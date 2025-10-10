@@ -26,7 +26,7 @@ public class ParkingSpot {
         return occupied;
     }
 
-    public void setOccupied(boolean Occupied){
+    public void setOccupied(boolean occupied){
         this.occupied = occupied;
     }
 }
